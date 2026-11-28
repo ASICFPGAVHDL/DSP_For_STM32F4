@@ -1,0 +1,5 @@
+D:/02_stm32_workespace/App swc/swc_conv_discret/Src/Ostask.c:38:13:fpu_Enable	4	static
+D:/02_stm32_workespace/App swc/swc_conv_discret/Src/Ostask.c:44:13:Pesudo_delay	24	static
+D:/02_stm32_workespace/App swc/swc_conv_discret/Src/Ostask.c:50:6:calcDftSign	56	static
+D:/02_stm32_workespace/App swc/swc_conv_discret/Src/Ostask.c:75:6:get_dft_magnitude	16	static
+D:/02_stm32_workespace/App swc/swc_conv_discret/Src/Ostask.c:87:5:Ostask	8	static

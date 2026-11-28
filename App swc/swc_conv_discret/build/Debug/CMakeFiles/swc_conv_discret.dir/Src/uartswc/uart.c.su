@@ -1,0 +1,5 @@
+D:/02_stm32_workespace/App swc/swc_conv_discret/Src/uartswc/uart.c:28:5:__io_putchar	16	static
+D:/02_stm32_workespace/App swc/swc_conv_discret/Src/uartswc/uart.c:33:6:uart2_tx_init	8	static
+D:/02_stm32_workespace/App swc/swc_conv_discret/Src/uartswc/uart.c:59:6:uart2_write	16	static
+D:/02_stm32_workespace/App swc/swc_conv_discret/Src/uartswc/uart.c:66:13:uart2_set_baudrate	16	static
+D:/02_stm32_workespace/App swc/swc_conv_discret/Src/uartswc/uart.c:71:17:compute_uart_bd	16	static

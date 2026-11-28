@@ -1,0 +1,12 @@
+# ninja log v7
+37	189	8167393862429821	CMakeFiles/swc_conv_discret.dir/Src/startup_stm32f411xx.S.obj	daafdb630bdbfff5
+17	265	8146471497390453	CMakeFiles/swc_conv_discret.dir/Src/main.c.obj	68fb914e43367111
+23	309	8167393862294322	CMakeFiles/swc_conv_discret.dir/Src/sysmem.c.obj	6e0834c9321a207e
+19	404	8167393862248938	CMakeFiles/swc_conv_discret.dir/Src/syscall.c.obj	59a1bf49b0e42fe3
+828	1017	8167393870345373	swc_conv_discret.elf	1bdc324259a31043
+7	312	8167393862133670	CMakeFiles/swc_conv_discret.dir/Src/signals/signals.c.obj	5f9f0fc505d39538
+10	828	8167393862168833	CMakeFiles/swc_conv_discret.dir/Src/SwcConvoDiscret/swcConv1D.cpp.obj	c45edf788947d08a
+30	376	8167393862364387	CMakeFiles/swc_conv_discret.dir/Src/uartswc/uart.c.obj	cfdeee79497019f9
+27	473	8167393862324325	CMakeFiles/swc_conv_discret.dir/Src/Ostask.c.obj	8e4fdf65ee6da4
+16	443	8167393862219090	CMakeFiles/swc_conv_discret.dir/Src/swcDft/swcDft.c.obj	f2c221ed9c9ef277
+34	378	8167393862399809	CMakeFiles/swc_conv_discret.dir/Src/swcTim1/swcTim1.c.obj	81f61209a5fe1943
